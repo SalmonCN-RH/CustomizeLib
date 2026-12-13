@@ -1,3 +1,5 @@
+本仓库已停止维护，新CustomizeLib见 [新lib](https://github.com/SalmonCN-RH/CustomizeLib.BepInEx)
+
 # 标题
 Release（可能）每个大版本更新一次，有想弄最新的可以自己编译一下，想发就发   
 
